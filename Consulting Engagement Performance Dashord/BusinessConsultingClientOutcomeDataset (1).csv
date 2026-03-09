@@ -1,0 +1,79 @@
+﻿ConsultingProjectID,ClietID,Country,City,Industry,Domain,StartDate,EndDate,Status,ActualEndDate,OnTime,OnBudget,OverBudget,UnderBudget,Rate_Service1_5,Rate_Com_1_5,ROI_Achieved
+P1001,CID-0001,United Kingdom,London,Aerospace,Strategy Consulting ,14-Jan-22,2-Aug-22,Complete,2-Aug-22,OnTime,Y,N,N,5,5,Y
+P1002,CID-0002,United Kingdom,Manchester,Agriculture,Management Consulting ,29-Jan-22,17-Aug-22,Complete,17-Aug-22,OnTime,Y,N,N,5,5,Y
+P1003,CID-0003,United Kingdom,Bermingham,Arts & Culture,Operations Consulting ,13-Feb-22,1-Sep-22,Complete,21-Sep-22,Late,N,Y,N,2,3,N
+P1004,CID-0004,United Kingdom,London,Automotive,Financial Advisory,28-Feb-22,16-Sep-22,Complete,16-Sep-22,OnTime,Y,N,N,5,5,Y
+P1005,CID-0005,United Kingdom,London,Aviation,HR Consulting,15-Mar-22,1-Oct-22,Complete,1-Oct-22,OnTime,Y,N,N,5,5,Y
+P1006,CID-0006,United Kingdom,London,Banking,Technology Consulting,30-Mar-22,16-Oct-22,Complete,16-Oct-22,OnTime,Y,N,N,5,5,Y
+P1007,CID-0007,United Kingdom,London,Chemicals,Strategy Consulting ,14-Apr-22,31-Oct-22,Complete,5-Dec-22,Late,N,Y,N,2,2,N
+P1008,CID-0008,United Kingdom,London,Construction,Management Consulting ,29-Apr-22,15-Nov-22,Complete,15-Nov-22,OnTime,Y,N,N,5,5,Y
+P1009,CID-0009,United Kingdom,Manchester,Defence,Operations Consulting ,14-May-22,30-Nov-22,Complete,30-Nov-22,OnTime,Y,N,N,5,5,Y
+P1010,CID-0010,United Kingdom,Manchester,Education,Financial Advisory,29-May-22,15-Dec-22,Complete,10-Dec-22,AheadOfTime,N,Y,N,4,4,N
+P1011,CID-0011,United Kingdom,Manchester,Energy,HR Consulting,13-Jun-22,30-Dec-22,Complete,30-Dec-22,OnTime,Y,N,N,5,5,Y
+P1012,CID-0012,United Kingdom,Bermingham,Family ,Technology Consulting,28-Jun-22,14-Jan-23,Complete,14-Jan-23,OnTime,Y,N,N,5,5,Y
+P1013,CID-0013,United Kingdom,Bermingham,Business,Strategy Consulting ,13-Jul-22,29-Jan-23,Complete,29-Jan-23,OnTime,Y,N,N,5,5,Y
+P1014,CID-0014,United Kingdom,Bermingham,Financial ,Management Consulting ,28-Jul-22,13-Feb-23,Complete,13-Feb-23,OnTime,Y,N,N,5,5,Y
+P1015,CID-0015,United Kingdom,Manchester,ServicesFood & Beverage,Operations Consulting ,12-Aug-22,28-Feb-23,Complete,4-Apr-23,Late,N,Y,N,2,2,N
+P1016,CID-0016,United Kingdom,Manchester,Football,Financial Advisory,27-Aug-22,15-Mar-23,Complete,19-Apr-23,Late,N,Y,N,2,3,N
+P1017,CID-0017,United Kingdom,London,Government,HR Consulting,11-Sep-22,30-Mar-23,Complete,30-Mar-23,OnTime,Y,N,N,5,5,Y
+P1018,CID-0018,United Kingdom,London,Healthcare,Technology Consulting,26-Sep-22,14-Apr-23,Complete,14-Apr-23,OnTime,Y,N,N,5,5,Y
+P1019,CID-0019,United Kingdom,London,Hospitality & Travel,Strategy Consulting ,11-Oct-22,29-Apr-23,Complete,29-Apr-23,OnTime,Y,N,N,5,5,Y
+P1020,CID-0020,United States,New York City,Housing ,Management Consulting ,26-Oct-22,14-May-23,Complete,3-Jun-23,Late,N,Y,N,2,3,N
+P1021,CID-0021,United States,Chicago,Corporations,Operations Consulting ,10-Nov-22,29-May-23,Complete,29-May-23,OnTime,Y,N,N,5,5,Y
+P1022,CID-0022,United States,Chicago,ICT,Financial Advisory,25-Nov-22,13-Jun-23,Complete,13-Jun-23,OnTime,Y,N,N,5,5,Y
+P1023,CID-0023,United States,Houston,Insurance,HR Consulting,10-Dec-22,28-Jun-23,Complete,18-Jun-23,AheadOfTime,N,Y,N,4,5,N
+P1024,CID-0024,United States,Houston,Local Government,Technology Consulting,25-Dec-22,13-Jul-23,Complete,3-Jul-23,AheadOfTime,N,Y,N,4,5,N
+P1025,CID-0025,United States,New York City,Luxury,Strategy Consulting ,9-Jan-23,28-Jul-23,Complete,28-Jul-23,OnTime,Y,N,N,5,5,Y
+P1026,CID-0026,United States,New York City,Manufacturing,Management Consulting ,24-Jan-23,12-Aug-23,Complete,12-Aug-23,OnTime,Y,N,N,5,5,Y
+P1027,CID-0027,United States,New York City,Maritime,Operations Consulting ,8-Feb-23,27-Aug-23,Complete,27-Aug-23,OnTime,Y,N,N,5,5,Y
+P1028,CID-0028,United States,New York City,Media,Financial Advisory,23-Feb-23,11-Sep-23,Complete,11-Sep-23,OnTime,Y,N,N,5,5,Y
+P1029,CID-0029,United States,New York City,Mining & Metals,HR Consulting,10-Mar-23,26-Sep-23,Complete,26-Sep-23,OnTime,Y,N,N,5,5,Y
+P1030,CID-0030,United States,Chicago,Non Profit,Technology Consulting,25-Mar-23,11-Oct-23,Complete,10-Nov-23,Late,N,Y,N,2,2,N
+P1031,CID-0031,United States,Chicago,Oil & Gas,Strategy Consulting ,9-Apr-23,26-Oct-23,Complete,26-Oct-23,OnTime,Y,N,N,5,5,Y
+P1032,CID-0032,United States,Chicago,Online,Management Consulting ,24-Apr-23,10-Nov-23,Complete,10-Nov-23,OnTime,Y,N,N,5,5,Y
+P1033,CID-0033,United States,Chicago,Pension,Operations Consulting ,9-May-23,25-Nov-23,Complete,25-Nov-23,OnTime,Y,N,N,5,5,Y
+P1034,CID-0034,United States,Chicago,Pharma & Life ,Financial Advisory,24-May-23,10-Dec-23,Complete,30-Nov-23,AheadOfTime,N,Y,N,4,5,N
+P1035,CID-0035,United States,Chicago,Sciences,HR Consulting,8-Jun-23,25-Dec-23,Complete,25-Dec-23,OnTime,Y,N,N,5,5,Y
+P1036,CID-0036,United States,San Diego,Private ,Technology Consulting,23-Jun-23,9-Jan-24,Complete,9-Jan-24,OnTime,Y,N,N,5,5,Y
+P1037,CID-0037,United States,San Diego,Equity,Strategy Consulting ,8-Jul-23,24-Jan-24,Complete,24-Jan-24,OnTime,Y,N,N,5,5,Y
+P1038,CID-0038,United States,San Diego,Public ,Management Consulting ,23-Jul-23,8-Feb-24,Complete,28-Feb-24,Late,N,Y,N,2,2,N
+P1039,CID-0039,United Kingdom,London,Safety,Operations Consulting ,7-Aug-23,23-Feb-24,Complete,14-Mar-24,Late,N,Y,N,2,2,N
+P1040,CID-0040,United Kingdom,London,Public ,Financial Advisory,22-Aug-23,9-Mar-24,Complete,29-Mar-24,Late,N,Y,N,2,2,N
+P1041,CID-0041,United Kingdom,London,Sector,HR Consulting,6-Sep-23,24-Mar-24,Complete,24-Mar-24,OnTime,Y,N,N,5,5,Y
+P1042,CID-0042,United Kingdom,Manchester,Public ,Technology Consulting,21-Sep-23,8-Apr-24,Complete,8-Apr-24,OnTime,Y,N,N,5,5,Y
+P1043,CID-0043,United Kingdom,Manchester,Transport,Strategy Consulting ,6-Oct-23,23-Apr-24,Complete,23-Apr-24,OnTime,Y,N,N,5,5,Y
+P1044,CID-0044,United Kingdom,Manchester,Real ,Management Consulting ,21-Oct-23,8-May-24,Complete,28-Apr-24,AheadOfTime,N,Y,N,4,4,N
+P1045,CID-0045,United Kingdom,Bermingham,Estate,Operations Consulting ,5-Nov-23,23-May-24,Complete,23-May-24,OnTime,Y,N,N,5,5,Y
+P1046,CID-0046,United Kingdom,Manchester,Retail,Financial Advisory,20-Nov-23,7-Jun-24,Complete,28-May-24,AheadOfTime,N,Y,N,4,4,N
+P1047,CID-0047,United Kingdom,Manchester,SME,HR Consulting,5-Dec-23,22-Jun-24,Complete,22-Jun-24,OnTime,Y,N,N,5,5,Y
+P1048,CID-0048,United Kingdom,Bermingham,Sport,Technology Consulting,20-Dec-23,7-Jul-24,Complete,7-Jul-24,OnTime,Y,N,N,5,5,Y
+P1049,CID-0049,United Kingdom,Bermingham,Technology,Strategy Consulting ,4-Jan-24,22-Jul-24,Complete,12-Jul-24,AheadOfTime,N,Y,N,4,4,N
+P1050,CID-0050,United Kingdom,Bermingham,Telecom,Management Consulting ,19-Jan-24,6-Aug-24,Complete,6-Aug-24,OnTime,Y,N,N,5,5,Y
+P1051,CID-0051,United Kingdom,London,Transport & Logistics,Operations Consulting ,3-Feb-24,21-Aug-24,Complete,21-Aug-24,OnTime,Y,N,N,5,5,Y
+P1052,CID-0052,United Kingdom,London,Utilities,Technology Consulting,18-Feb-24,5-Sep-24,Complete,25-Sep-24,Late,N,Y,N,2,2,N
+P1053,CID-0053,United Kingdom,Manchester,Public ,Management Consulting ,4-Mar-24,20-Sep-24,Complete,20-Sep-24,OnTime,Y,N,N,5,5,Y
+P1054,CID-0054,United Kingdom,Manchester,Safety,Operations Consulting ,19-Mar-24,5-Oct-24,Complete,25-Oct-24,Late,N,Y,N,2,2,N
+P1055,CID-0055,United States,San Diego,Public ,Financial Advisory,3-Apr-24,20-Oct-24,Complete,20-Oct-24,OnTime,Y,N,N,5,5,Y
+P1056,CID-0056,United States,San Diego,Sector,HR Consulting,18-Apr-24,4-Nov-24,Complete,4-Nov-24,OnTime,Y,N,N,5,5,Y
+P1057,CID-0057,United Kingdom,London,Corporations,Operations Consulting ,3-May-24,19-Nov-24,Complete,9-Nov-24,AheadOfTime,N,Y,N,4,5,N
+P1058,CID-0058,United Kingdom,London,ICT,Financial Advisory,18-May-24,4-Dec-24,Complete,4-Dec-24,OnTime,Y,N,N,5,5,Y
+P1059,CID-0059,United States,Houston,Insurance,HR Consulting,2-Jun-24,19-Dec-24,Complete,19-Dec-24,OnTime,Y,N,N,5,5,Y
+P1060,CID-0060,United States,Houston,Local Government,Technology Consulting,17-Jun-24,3-Jan-25,Complete,3-Jan-25,OnTime,Y,N,N,5,5,Y
+P1061,CID-0061,United States,New York City,Luxury,Strategy Consulting ,2-Jul-24,18-Jan-25,Complete,7-Feb-25,Late,N,Y,N,2,2,N
+P1062,CID-0062,United States,New York City,Manufacturing,Management Consulting ,17-Jul-24,2-Feb-25,Complete,22-Feb-25,Late,N,Y,N,2,2,N
+P1063,CID-0063,United States,New York City,Maritime,Operations Consulting ,1-Aug-24,17-Feb-25,Complete,17-Feb-25,OnTime,Y,N,N,5,5,Y
+P1064,CID-0064,United States,San Diego,Media,Financial Advisory,16-Aug-24,4-Mar-25,Complete,4-Mar-25,OnTime,Y,N,N,5,5,Y
+P1065,CID-0065,United States,San Diego,Mining & Metals,HR Consulting,31-Aug-24,19-Mar-25,Complete,19-Mar-25,OnTime,Y,N,N,5,5,Y
+P1066,CID-0066,United Kingdom,London,Non Profit,Technology Consulting,15-Sep-24,3-Apr-25,Complete,3-Apr-25,OnTime,Y,N,N,5,5,Y
+P1067,CID-0067,United Kingdom,London,Oil & Gas,Strategy Consulting ,30-Sep-24,18-Apr-25,Complete,8-May-25,Late,N,Y,N,2,3,N
+P1068,CID-0068,United States,Houston,Online,Management Consulting ,15-Oct-24,3-May-25,Complete,3-May-25,OnTime,Y,N,N,5,5,Y
+P1069,CID-0069,United States,Houston,Telecom,Management Consulting ,30-Oct-24,18-May-25,Complete,18-May-25,OnTime,Y,N,N,5,5,Y
+P1070,CID-0070,United States,New York City,Transport & Logistics,Operations Consulting ,14-Nov-24,2-Jun-25,Complete,22-Jun-25,Late,N,Y,N,2,2,N
+P1071,CID-0071,United States,San Diego,Utilities,Technology Consulting,29-Nov-24,17-Jun-25,Complete,17-Jun-25,OnTime,Y,N,N,5,5,Y
+P1072,CID-0072,United States,San Diego,Public ,Management Consulting ,14-Dec-24,2-Jul-25,Complete,2-Jul-25,OnTime,Y,N,N,5,5,Y
+P1073,CID-0073,United Kingdom,London,Safety,Operations Consulting ,29-Dec-24,17-Jul-25,Complete,6-Aug-25,Late,N,Y,N,2,2,N
+P1074,CID-0074,United Kingdom,London,Public ,Financial Advisory,13-Jan-25,1-Aug-25,Complete,21-Aug-25,Late,N,Y,N,2,2,N
+P1075,CID-0075,United States,Houston,Sector,HR Consulting,28-Jan-25,16-Aug-25,Complete,5-Sep-25,Late,N,Y,N,2,3,N
+P1076,CID-0076,United States,Houston,Corporations,Operations Consulting ,12-Feb-25,31-Aug-25,Complete,31-Aug-25,OnTime,Y,N,N,5,5,Y
+P1077,CID-0077,United States,New York City,ICT,Financial Advisory,27-Feb-25,15-Sep-25,Complete,15-Sep-25,OnTime,Y,N,N,5,4,Y
+P1078,CID-0078,United Kingdom,London,Insurance,HR Consulting,14-Mar-25,30-Sep-25,Complete,30-Sep-25,OnTime,Y,N,N,5,5,Y
